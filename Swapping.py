@@ -1,0 +1,7 @@
+x=input("Enter the value of x:")
+y=input("Enter the value of y:")
+print("Before swapping:")
+print("x=",x,"\ny=",y)
+(x,y)=(y,x)
+print("After swapping:")
+print("x=",x,"\ny=",y)

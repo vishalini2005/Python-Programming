@@ -1,0 +1,21 @@
+Python 
+Python is a high-level, general-purpose, interpreted programming language created by Guido van Rossum and first released in 1991.  It is designed with an emphasis on code readability, using clear syntax and indentation instead of complex symbols.  Python supports object-oriented, procedural, and functional programming paradigms, making it highly flexible.  It has a large standard library and ecosystem of third-party modules, which reduces development time.Python is platform-independent, meaning the same program can run on Windows, macOS, and Linux without modification.
+
+Key Features of Python
+Simple and easy-to-learn syntax
+Interpreted and dynamically typed
+Automatic memory management
+Extensive library support
+Open-source and community-driven
+
+Applications of Python:
+Web development (Django, Flask)
+Data science and machine learning
+Artificial intelligence and deep learning
+Automation and scripting
+Game development and desktop applications
+
+Example
+print("Hello, Python!")
+Output:
+Hello, Python!
